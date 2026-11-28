@@ -1,7 +1,12 @@
 {
-  "version": "2026-11-28-06",
+  "version": "2026-11-28-07",
   "title": "Nova atualização!",
   "items": [
+    {
+      "icon": "shield",
+      "title": "Conta do responsável com CPF e senha",
+      "text": "O convite da matrícula permite criar o acesso do responsável com CPF e senha. O CPF não é armazenado em texto original. O aluno vê a camisa e o responsável faz a compra; o lembrete de mensalidade de três dias chega só ao responsável."
+    },
     {
       "icon": "shirt",
       "title": "Camisa do curso",
