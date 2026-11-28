@@ -1,7 +1,12 @@
 {
-  "version": "2026-11-28-07",
+  "version": "2026-11-28-08",
   "title": "Nova atualização!",
   "items": [
+    {
+      "icon": "user",
+      "title": "Até três responsáveis por matrícula",
+      "text": "Veja nome, telefone e ativação de cada responsável em cards. Os convites explicam CPF e senha, com validação dos dígitos verificadores no aplicativo e no servidor."
+    },
     {
       "icon": "shield",
       "title": "Conta do responsável com CPF e senha",
