@@ -1,7 +1,12 @@
 {
-  "version": "2026-11-28-08",
+  "version": "2026-12-03-01",
   "title": "Nova atualização!",
   "items": [
+    {
+      "icon": "shirt",
+      "title": "Camisa com pagamento integral",
+      "text": "A compra da camisa agora usa somente o valor total em um único Pix. A configuração tem um único QR Code e a produção exige 100% do pagamento confirmado."
+    },
     {
       "icon": "user",
       "title": "Até três responsáveis por matrícula",
