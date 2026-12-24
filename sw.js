@@ -1,4 +1,4 @@
-const CACHE = 'uti-student-shell-1a90b173945f88f5'
+const CACHE = 'uti-student-shell-82583282461496b4'
 const base = new URL(self.registration.scope)
 const local = path => new URL(path, base).href
 
